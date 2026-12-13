@@ -36,7 +36,6 @@ authorization decision and never sees data the user is not allowed to see.
 - [Security notes](#security-notes)
 - [Known limitations](#known-limitations)
 - [Roadmap](#roadmap)
-- [Contributors](#contributors)
 - [License](#license)
 - [Acknowledgements](#acknowledgements)
 
@@ -339,14 +338,6 @@ From [docs/final/KNOWN_LIMITATIONS.md](docs/final/KNOWN_LIMITATIONS.md):
 - Persistent sessions across browser refresh
 - Containerized setup (Docker Compose for MySQL, Neo4j, Ollama, backend, frontend)
 - Richer, non-uniform synthetic data and a larger document corpus
-
-## Contributors
-
-- [rajmehta03](https://github.com/rajmehta03)
-- [arpit-rath](https://github.com/arpit-rath)
-
-Developed in the Department of Computer Science and Engineering, SRM Institute of Science and
-Technology, Kattankulathur.
 
 ## License
 
