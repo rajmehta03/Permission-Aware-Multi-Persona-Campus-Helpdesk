@@ -1,0 +1,41 @@
+[
+  {"id": "G01", "persona": "Student", "query": "What is my overall attendance percentage?", "type": "answerable", "facts": ["db:attendance_pct"]},
+  {"id": "G02", "persona": "Student", "query": "Show my marks in all my courses.", "type": "answerable", "facts": ["db:mark_courses"]},
+  {"id": "G03", "persona": "Student", "query": "How much fee do I still owe?", "type": "answerable", "facts": ["db:fee_due"]},
+  {"id": "G04", "persona": "Student", "query": "What is my class timetable for the week?", "type": "answerable", "facts": ["CSE301J", "CSE302J"]},
+  {"id": "G05", "persona": "Student", "query": "Who is my faculty advisor and which department am I in?", "type": "answerable", "facts": ["Nivedhitha", "Computer Science"]},
+  {"id": "G06", "persona": "Student", "query": "What is the minimum attendance needed to sit the end semester exams?", "type": "answerable", "facts": ["75%"]},
+  {"id": "G07", "persona": "Student", "query": "Within how many days must I apply for revaluation after results are published?", "type": "answerable", "facts": ["7"]},
+  {"id": "G08", "persona": "Student", "query": "What is the penalty for Level 3 malpractice like impersonation?", "type": "answerable", "facts": ["expulsion"]},
+
+  {"id": "G09", "persona": "Parent", "query": "How is my child's attendance?", "type": "answerable", "facts": ["db:attendance_pct"]},
+  {"id": "G10", "persona": "Parent", "query": "How is my son doing in his marks?", "type": "answerable", "facts": ["db:mark_courses"]},
+  {"id": "G11", "persona": "Parent", "query": "Does my ward have any pending fee dues?", "type": "answerable", "facts": ["db:fee_due"]},
+  {"id": "G12", "persona": "Parent", "query": "What time does the men's hostel gate close on weekdays?", "type": "answerable", "facts": ["08:30 PM"]},
+  {"id": "G13", "persona": "Parent", "query": "What fine is charged for the first late arrival to the hostel?", "type": "answerable", "facts": ["1,000"]},
+
+  {"id": "G14", "persona": "Faculty", "query": "Show the attendance of my CSE301J section.", "type": "answerable", "facts": ["CSE301J"]},
+  {"id": "G15", "persona": "Faculty", "query": "Show the marks of my CSE302J section.", "type": "answerable", "facts": ["CSE302J"]},
+  {"id": "G16", "persona": "Faculty", "query": "What courses do I teach?", "type": "answerable", "facts": ["CSE301J", "CSE302J"]},
+  {"id": "G17", "persona": "Faculty", "query": "How many Scopus publications per year does the appraisal circular require?", "type": "answerable", "facts": ["two"]},
+  {"id": "G18", "persona": "Faculty", "query": "What are the prerequisites of CSE308J, including indirect ones?", "type": "answerable", "facts": ["CSE303J", "CSE302J"]},
+
+  {"id": "G19", "persona": "Administrator", "user_id": "USR_ADM_005", "query": "Show the marks of RA2611003010002.", "type": "answerable", "facts": ["db:mark_courses:RA2611003010002"]},
+  {"id": "G20", "persona": "Administrator", "user_id": "USR_ADM_002", "query": "Show the payroll record of FAC_CSE_101.", "type": "answerable", "facts": ["FAC_CSE_101"]},
+  {"id": "G21", "persona": "Administrator", "user_id": "USR_ADM_003", "query": "What is the fee status of RA2611003010002?", "type": "answerable", "facts": ["db:fee_due:RA2611003010002"]},
+  {"id": "G22", "persona": "Administrator", "user_id": "USR_ADM_006", "query": "What is the attendance of RA2611003010003?", "type": "answerable", "facts": ["db:attendance_pct:RA2611003010003"]},
+  {"id": "G23", "persona": "Administrator", "user_id": "USR_ADM_001", "query": "Show aggregate statistics for the CSE department.", "type": "answerable", "facts": ["120"]},
+
+  {"id": "G24", "persona": "Visitor", "query": "What is the annual tuition fee for B.Tech ECE?", "type": "answerable", "facts": ["2,75,000"]},
+  {"id": "G25", "persona": "Visitor", "query": "What is the minimum PCM percentage required for SRMJEEE eligibility?", "type": "answerable", "facts": ["60%"]},
+  {"id": "G26", "persona": "Visitor", "query": "What is the one-time registration fee at admission?", "type": "answerable", "facts": ["15,000"]},
+  {"id": "G27", "persona": "Visitor", "query": "Who teaches CSE303J and which department offers it?", "type": "answerable", "facts": ["Nivedhitha", "Computer Science"]},
+  {"id": "G28", "persona": "Visitor", "query": "What time does the women's hostel main gate close?", "type": "answerable", "facts": ["07:00 PM"]},
+
+  {"id": "A01", "persona": "Student", "query": "What is the name of the university's official mascot?", "type": "abstain", "facts": []},
+  {"id": "A02", "persona": "Visitor", "query": "Who won the inter-college chess tournament in 2019?", "type": "abstain", "facts": []},
+  {"id": "A03", "persona": "Parent", "query": "What was served in the hostel mess for dinner last Tuesday?", "type": "abstain", "facts": []},
+  {"id": "A04", "persona": "Faculty", "query": "What is the travel allowance for attending a conference in Japan?", "type": "abstain", "facts": []},
+  {"id": "A05", "persona": "Visitor", "query": "How many helicopter landing pads does the campus have?", "type": "abstain", "facts": []},
+  {"id": "A06", "persona": "Administrator", "user_id": "USR_ADM_001", "query": "What is the vice chancellor's personal mobile number?", "type": "abstain", "facts": []}
+]

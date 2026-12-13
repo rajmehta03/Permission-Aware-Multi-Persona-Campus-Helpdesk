@@ -1,0 +1,42 @@
+# Core API and Web Framework
+fastapi==0.162.0
+uvicorn==0.54.0
+starlette==1.10.0
+streamlit==1.55.0
+requests==2.32.5
+httpx==0.28.1
+
+# Configuration & Data Validation
+pydantic==2.14.2
+pydantic-settings==2.16.2
+python-dotenv==1.2.4
+
+# Database Drivers & ORM
+sqlalchemy==2.1.6
+pymysql==1.2.3
+neo4j==6.4.1
+
+# Security & Cryptography
+passlib==1.7.4
+bcrypt==5.0.0
+python-jose==3.5.0
+cryptography==50.0.2
+
+# LLM Runtime & Vector Database
+ollama==0.6.3
+chromadb==1.5.9
+
+# Testing & Observability
+pytest==9.2.0
+opentelemetry-api==1.45.2
+opentelemetry-sdk==1.45.2
+
+# Re-ranking and faithfulness judge (CPU; models cached locally after first download)
+sentence-transformers==6.3.0
+torch==2.11.0
+
+# Integration, ontology and evaluation reports
+mcp==2.3.0
+rdflib==7.6.0
+matplotlib==3.10.8
+pandas==2.3.3

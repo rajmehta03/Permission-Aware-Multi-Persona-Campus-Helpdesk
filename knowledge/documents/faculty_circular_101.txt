@@ -1,0 +1,19 @@
+SRM INSTITUTE OF SCIENCE AND TECHNOLOGY
+Office of Academic Affairs & Faculty Development
+Internal Departmental Circular: Academic Staff Appraisal Protocol 2026-2027
+
+Document ID: DOC_ADMIN_CIRCULAR_101
+Visibility: FACULTY_ONLY
+
+1. Annual Faculty Performance Appraisal Indicators (API)
+This circular is strictly intended for internal teaching and research faculty members in the Department of Computer Science & Engineering. It contains confidential metrics governing annual increments, promotions, and research incentives.
+
+2. Publication and Sponsored Research Targets
+All Assistant and Associate Professors are required to publish a minimum of two research manuscripts per academic year in Scopus-indexed or Web of Science (SCI/SCIE) core journals with a minimum impact factor of 2.0.
+Faculty supervising PhD scholars must ensure scholars submit biannual progress reports through the Research Directorate portal by October 31 and April 30 respectively.
+
+3. Student Feedback Weightage and Peer Review
+End-semester student instructional evaluations carry a 30% weightage in the overall annual performance appraisal score. Any faculty member securing an aggregate student rating below 3.5 on a 5.0 scale must undergo an instructional pedagogy improvement workshop conducted by the Center for Teaching and Learning.
+
+4. Confidential Casework and Exam Setting
+Faculty assigned as Chief Question Paper Setters for university semester examinations must maintain strict confidentiality. Question paper drafts must be encrypted using university-issued PGP keys and submitted exclusively via physical hardware tokens to the confidential section of the COE office. Disclosing paper contents or grading rubrics to unauthorized personnel or students constitutes gross professional misconduct.

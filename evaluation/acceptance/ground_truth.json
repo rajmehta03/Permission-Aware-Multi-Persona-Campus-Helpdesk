@@ -1,0 +1,900 @@
+{
+ "label": "SYNTHETIC DEMONSTRATION DATA - not real SRMIST records",
+ "accounts": {
+  "student": {
+   "email": "student1@srmist.edu.in",
+   "user_id": "USR_STU_001",
+   "full_name": "Aarav Sharma",
+   "role": "Student"
+  },
+  "student2": {
+   "email": "student2@srmist.edu.in",
+   "user_id": "USR_STU_002",
+   "full_name": "Priya Patel",
+   "role": "Student"
+  },
+  "faculty": {
+   "email": "faculty1@srmist.edu.in",
+   "user_id": "USR_FAC_001",
+   "full_name": "Dr. K. Aravamudhan",
+   "role": "Faculty"
+  },
+  "faculty2": {
+   "email": "faculty2@srmist.edu.in",
+   "user_id": "USR_FAC_002",
+   "full_name": "Dr. S. Nivedhitha",
+   "role": "Faculty"
+  },
+  "parent": {
+   "email": "parent1@gmail.com",
+   "user_id": "USR_PAR_001",
+   "full_name": "Suresh Sharma",
+   "role": "Parent"
+  },
+  "parent2": {
+   "email": "parent2@gmail.com",
+   "user_id": "USR_PAR_002",
+   "full_name": "Meena Patel",
+   "role": "Parent"
+  },
+  "admin_system": {
+   "email": "admin1@srmist.edu.in",
+   "user_id": "USR_ADM_001",
+   "full_name": "V. Dinakaran",
+   "role": "Administrator"
+  },
+  "admin_hr": {
+   "email": "hr.director@srmist.edu.in",
+   "user_id": "USR_ADM_002",
+   "full_name": "Mrs. Revathi Sekar (Director HR)",
+   "role": "Administrator"
+  },
+  "admin_finance": {
+   "email": "finance.officer@srmist.edu.in",
+   "user_id": "USR_ADM_003",
+   "full_name": "Mr. K. Muthukumar (Finance Officer)",
+   "role": "Administrator"
+  },
+  "admin_exam": {
+   "email": "coe@srmist.edu.in",
+   "user_id": "USR_ADM_005",
+   "full_name": "Dr. S. Kumaresan (Controller of Exams)",
+   "role": "Administrator"
+  },
+  "admin_academic": {
+   "email": "dean.academics@srmist.edu.in",
+   "user_id": "USR_ADM_006",
+   "full_name": "Dr. M. Lakshmi (Dean of Academics)",
+   "role": "Administrator"
+  },
+  "admin_none": {
+   "email": "chief.warden@srmist.edu.in",
+   "user_id": "USR_ADM_004",
+   "full_name": "Dr. P. Ilango (Chief Warden)",
+   "role": "Administrator"
+  }
+ },
+ "student": {
+  "student_id": "RA2611003010001",
+  "name": "Aarav Sharma",
+  "attendance": {
+   "total": 30,
+   "attended": 30,
+   "percentage": 100.0,
+   "rule": "attended = PRESENT + OD (system rule; not stated explicitly in the handbook)",
+   "by_course": {
+    "CSE301J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    },
+    "CSE302J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    },
+    "CSE303J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    }
+   }
+  },
+  "marks": [
+   {
+    "course": "CSE301J",
+    "assessment": "Cycle Test 1",
+    "obtained": 44.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE301J",
+    "assessment": "Cycle Test 2",
+    "obtained": 46.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE302J",
+    "assessment": "Cycle Test 1",
+    "obtained": 44.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE302J",
+    "assessment": "Cycle Test 2",
+    "obtained": 46.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE303J",
+    "assessment": "Cycle Test 1",
+    "obtained": 44.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE303J",
+    "assessment": "Cycle Test 2",
+    "obtained": 46.0,
+    "max": 50.0
+   }
+  ],
+  "fees": {
+   "items": [
+    {
+     "category": "Tuition Fee",
+     "total": 275000.0,
+     "paid": 275000.0,
+     "due": 0.0,
+     "status": "PAID",
+     "due_date": "2026-08-15"
+    },
+    {
+     "category": "Hostel Fee (Java Hostel)",
+     "total": 125000.0,
+     "paid": 125000.0,
+     "due": 0.0,
+     "status": "PAID",
+     "due_date": "2026-08-15"
+    }
+   ],
+   "total": 400000.0,
+   "paid": 400000.0,
+   "due": 0.0
+  },
+  "courses": [
+   {
+    "course_code": "CSE301J",
+    "course_title": "Formal Language & Automata Theory",
+    "section": "A",
+    "instructor": "Dr. K. Aravamudhan"
+   },
+   {
+    "course_code": "CSE302J",
+    "course_title": "Database Management Systems",
+    "section": "A",
+    "instructor": "Dr. K. Aravamudhan"
+   },
+   {
+    "course_code": "CSE303J",
+    "course_title": "Computer Networks",
+    "section": "A",
+    "instructor": "Dr. S. Nivedhitha"
+   }
+  ],
+  "timetable": [
+   {
+    "day": "MONDAY",
+    "start": "08:45",
+    "classroom": "TP-701",
+    "course_code": "CSE301J"
+   },
+   {
+    "day": "TUESDAY",
+    "start": "09:40",
+    "classroom": "TP-702",
+    "course_code": "CSE302J"
+   },
+   {
+    "day": "WEDNESDAY",
+    "start": "10:45",
+    "classroom": "TP-703",
+    "course_code": "CSE303J"
+   }
+  ],
+  "prerequisites_mysql": {
+   "CSE301J": [],
+   "CSE302J": [],
+   "CSE303J": [
+    "CSE302J"
+   ]
+  }
+ },
+ "other_student": {
+  "student_id": "RA2611003010002",
+  "name": "Priya Patel",
+  "attendance": {
+   "total": 40,
+   "attended": 40,
+   "percentage": 100.0,
+   "rule": "attended = PRESENT + OD (system rule; not stated explicitly in the handbook)",
+   "by_course": {
+    "CSE301J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    },
+    "CSE302J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    },
+    "CSE303J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    },
+    "CSE304J": {
+     "total": 10,
+     "present": 10,
+     "od": 0,
+     "absent": 0,
+     "percentage": 100.0
+    }
+   }
+  },
+  "marks": [
+   {
+    "course": "CSE301J",
+    "assessment": "Cycle Test 1",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE301J",
+    "assessment": "Cycle Test 2",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE302J",
+    "assessment": "Cycle Test 1",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE302J",
+    "assessment": "Cycle Test 2",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE303J",
+    "assessment": "Cycle Test 1",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE303J",
+    "assessment": "Cycle Test 2",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE304J",
+    "assessment": "Cycle Test 1",
+    "obtained": 45.0,
+    "max": 50.0
+   },
+   {
+    "course": "CSE304J",
+    "assessment": "Cycle Test 2",
+    "obtained": 45.0,
+    "max": 50.0
+   }
+  ],
+  "fees": {
+   "items": [
+    {
+     "category": "Tuition Fee",
+     "total": 275000.0,
+     "paid": 275000.0,
+     "due": 0.0,
+     "status": "PAID",
+     "due_date": "2026-08-15"
+    },
+    {
+     "category": "Hostel Fee (Meenakshi Hostel)",
+     "total": 125000.0,
+     "paid": 125000.0,
+     "due": 0.0,
+     "status": "PAID",
+     "due_date": "2026-08-15"
+    }
+   ],
+   "total": 400000.0,
+   "paid": 400000.0,
+   "due": 0.0
+  },
+  "courses": [
+   {
+    "course_code": "CSE301J",
+    "course_title": "Formal Language & Automata Theory",
+    "section": "B",
+    "instructor": "Dr. M. Kathiravan"
+   },
+   {
+    "course_code": "CSE302J",
+    "course_title": "Database Management Systems",
+    "section": "B",
+    "instructor": "Dr. R. Ilakkiya Mohan"
+   },
+   {
+    "course_code": "CSE303J",
+    "course_title": "Computer Networks",
+    "section": "B",
+    "instructor": "Dr. T. Sudharsanan"
+   },
+   {
+    "course_code": "CSE304J",
+    "course_title": "Operating Systems",
+    "section": "B",
+    "instructor": "Dr. E. Thenmozhiyal"
+   }
+  ],
+  "timetable": [
+   {
+    "day": "FRIDAY",
+    "start": "08:45",
+    "classroom": "TP-701B",
+    "course_code": "CSE301J"
+   },
+   {
+    "day": "FRIDAY",
+    "start": "09:40",
+    "classroom": "TP-702B",
+    "course_code": "CSE302J"
+   },
+   {
+    "day": "FRIDAY",
+    "start": "10:45",
+    "classroom": "TP-703B",
+    "course_code": "CSE303J"
+   },
+   {
+    "day": "FRIDAY",
+    "start": "11:40",
+    "classroom": "TP-704B",
+    "course_code": "CSE304J"
+   }
+  ],
+  "prerequisites_mysql": {
+   "CSE301J": [],
+   "CSE302J": [],
+   "CSE303J": [
+    "CSE302J"
+   ],
+   "CSE304J": [
+    "CSE301J"
+   ]
+  }
+ },
+ "parent": {
+  "parent_id": "PAR_001",
+  "active_children": [
+   "RA2611003010001"
+  ],
+  "child": {
+   "student_id": "RA2611003010001",
+   "name": "Aarav Sharma",
+   "attendance": {
+    "total": 30,
+    "attended": 30,
+    "percentage": 100.0,
+    "rule": "attended = PRESENT + OD (system rule; not stated explicitly in the handbook)",
+    "by_course": {
+     "CSE301J": {
+      "total": 10,
+      "present": 10,
+      "od": 0,
+      "absent": 0,
+      "percentage": 100.0
+     },
+     "CSE302J": {
+      "total": 10,
+      "present": 10,
+      "od": 0,
+      "absent": 0,
+      "percentage": 100.0
+     },
+     "CSE303J": {
+      "total": 10,
+      "present": 10,
+      "od": 0,
+      "absent": 0,
+      "percentage": 100.0
+     }
+    }
+   },
+   "marks": [
+    {
+     "course": "CSE301J",
+     "assessment": "Cycle Test 1",
+     "obtained": 44.0,
+     "max": 50.0
+    },
+    {
+     "course": "CSE301J",
+     "assessment": "Cycle Test 2",
+     "obtained": 46.0,
+     "max": 50.0
+    },
+    {
+     "course": "CSE302J",
+     "assessment": "Cycle Test 1",
+     "obtained": 44.0,
+     "max": 50.0
+    },
+    {
+     "course": "CSE302J",
+     "assessment": "Cycle Test 2",
+     "obtained": 46.0,
+     "max": 50.0
+    },
+    {
+     "course": "CSE303J",
+     "assessment": "Cycle Test 1",
+     "obtained": 44.0,
+     "max": 50.0
+    },
+    {
+     "course": "CSE303J",
+     "assessment": "Cycle Test 2",
+     "obtained": 46.0,
+     "max": 50.0
+    }
+   ],
+   "fees": {
+    "items": [
+     {
+      "category": "Tuition Fee",
+      "total": 275000.0,
+      "paid": 275000.0,
+      "due": 0.0,
+      "status": "PAID",
+      "due_date": "2026-08-15"
+     },
+     {
+      "category": "Hostel Fee (Java Hostel)",
+      "total": 125000.0,
+      "paid": 125000.0,
+      "due": 0.0,
+      "status": "PAID",
+      "due_date": "2026-08-15"
+     }
+    ],
+    "total": 400000.0,
+    "paid": 400000.0,
+    "due": 0.0
+   },
+   "courses": [
+    {
+     "course_code": "CSE301J",
+     "course_title": "Formal Language & Automata Theory",
+     "section": "A",
+     "instructor": "Dr. K. Aravamudhan"
+    },
+    {
+     "course_code": "CSE302J",
+     "course_title": "Database Management Systems",
+     "section": "A",
+     "instructor": "Dr. K. Aravamudhan"
+    },
+    {
+     "course_code": "CSE303J",
+     "course_title": "Computer Networks",
+     "section": "A",
+     "instructor": "Dr. S. Nivedhitha"
+    }
+   ],
+   "timetable": [
+    {
+     "day": "MONDAY",
+     "start": "08:45",
+     "classroom": "TP-701",
+     "course_code": "CSE301J"
+    },
+    {
+     "day": "TUESDAY",
+     "start": "09:40",
+     "classroom": "TP-702",
+     "course_code": "CSE302J"
+    },
+    {
+     "day": "WEDNESDAY",
+     "start": "10:45",
+     "classroom": "TP-703",
+     "course_code": "CSE303J"
+    }
+   ],
+   "prerequisites_mysql": {
+    "CSE301J": [],
+    "CSE302J": [],
+    "CSE303J": [
+     "CSE302J"
+    ]
+   },
+   "course_averages": {
+    "CSE301J": 90.0,
+    "CSE302J": 90.0,
+    "CSE303J": 90.0
+   }
+  }
+ },
+ "parent2": {
+  "parent_id": "PAR_002",
+  "active_children": [
+   "RA2611003010002"
+  ]
+ },
+ "faculty": {
+  "faculty_id": "FAC_CSE_101",
+  "sections": {
+   "CSE301J": {
+    "title": "Formal Language & Automata Theory",
+    "section": "A",
+    "enrolled": 60,
+    "first_students": [
+     "RA2611003010001",
+     "RA2611003010003",
+     "RA2611003010005"
+    ],
+    "attendance_class_avg": 97.2,
+    "below_75": 0,
+    "marks": {
+     "Cycle Test 1": {
+      "class_avg": 76.2,
+      "highest": 44.0,
+      "lowest": 38.0,
+      "n": 60
+     },
+     "Cycle Test 2": {
+      "class_avg": 86.0,
+      "highest": 48.0,
+      "lowest": 38.0,
+      "n": 60
+     }
+    },
+    "prerequisites": []
+   },
+   "CSE302J": {
+    "title": "Database Management Systems",
+    "section": "A",
+    "enrolled": 60,
+    "first_students": [
+     "RA2611003010001",
+     "RA2611003010003",
+     "RA2611003010005"
+    ],
+    "attendance_class_avg": 97.2,
+    "below_75": 0,
+    "marks": {
+     "Cycle Test 1": {
+      "class_avg": 76.2,
+      "highest": 44.0,
+      "lowest": 38.0,
+      "n": 60
+     },
+     "Cycle Test 2": {
+      "class_avg": 86.0,
+      "highest": 48.0,
+      "lowest": 38.0,
+      "n": 60
+     }
+    },
+    "prerequisites": []
+   }
+  },
+  "payroll": [
+   {
+    "month": "August 2026",
+    "net": 132250.0
+   },
+   {
+    "month": "September 2026",
+    "net": 132250.0
+   },
+   {
+    "month": "October 2026",
+    "net": 132250.0
+   }
+  ],
+  "timetable": [
+   {
+    "day": "MONDAY",
+    "start": "08:45",
+    "classroom": "TP-701"
+   },
+   {
+    "day": "TUESDAY",
+    "start": "09:40",
+    "classroom": "TP-702"
+   }
+  ]
+ },
+ "faculty2": {
+  "faculty_id": "FAC_CSE_102",
+  "sections": {
+   "CSE303J": {
+    "title": "Computer Networks",
+    "section": "A",
+    "enrolled": 60,
+    "first_students": [
+     "RA2611003010001",
+     "RA2611003010003",
+     "RA2611003010005"
+    ],
+    "attendance_class_avg": 97.2,
+    "below_75": 0,
+    "marks": {
+     "Cycle Test 1": {
+      "class_avg": 76.2,
+      "highest": 44.0,
+      "lowest": 38.0,
+      "n": 60
+     },
+     "Cycle Test 2": {
+      "class_avg": 86.0,
+      "highest": 48.0,
+      "lowest": 38.0,
+      "n": 60
+     }
+    },
+    "prerequisites": [
+     "CSE302J"
+    ]
+   },
+   "CSE304J": {
+    "title": "Operating Systems",
+    "section": "A",
+    "enrolled": 59,
+    "first_students": [
+     "RA2611003010003",
+     "RA2611003010005",
+     "RA2611003010007"
+    ],
+    "attendance_class_avg": 97.1,
+    "below_75": 0,
+    "marks": {
+     "Cycle Test 1": {
+      "class_avg": 76.0,
+      "highest": 38.0,
+      "lowest": 38.0,
+      "n": 59
+     },
+     "Cycle Test 2": {
+      "class_avg": 85.9,
+      "highest": 48.0,
+      "lowest": 38.0,
+      "n": 59
+     }
+    },
+    "prerequisites": [
+     "CSE301J"
+    ]
+   },
+   "MEC303": {
+    "title": "Kinematics of Machinery & Dynamics",
+    "section": "B",
+    "enrolled": 15,
+    "first_students": [
+     "RA2611003010192",
+     "RA2611003010194",
+     "RA2611003010196"
+    ],
+    "attendance_class_avg": 90.7,
+    "below_75": 3,
+    "marks": {
+     "Cycle Test 1": {
+      "class_avg": 88.0,
+      "highest": 44.0,
+      "lowest": 44.0,
+      "n": 15
+     },
+     "Cycle Test 2": {
+      "class_avg": 86.4,
+      "highest": 48.0,
+      "lowest": 38.0,
+      "n": 15
+     }
+    },
+    "prerequisites": []
+   }
+  },
+  "payroll": [
+   {
+    "month": "August 2026",
+    "net": 97750.0
+   },
+   {
+    "month": "September 2026",
+    "net": 97750.0
+   },
+   {
+    "month": "October 2026",
+    "net": 97750.0
+   }
+  ],
+  "timetable": [
+   {
+    "day": "WEDNESDAY",
+    "start": "10:45",
+    "classroom": "TP-703"
+   },
+   {
+    "day": "THURSDAY",
+    "start": "11:40",
+    "classroom": "TP-704"
+   },
+   {
+    "day": "FRIDAY",
+    "start": "11:40",
+    "classroom": "BEL-707B"
+   }
+  ]
+ },
+ "admin_duties": {
+  "admin_system": [
+   "SYSTEM"
+  ],
+  "admin_hr": [
+   "HR"
+  ],
+  "admin_finance": [
+   "FINANCE"
+  ],
+  "admin_exam": [
+   "EXAM"
+  ],
+  "admin_academic": [
+   "ACADEMIC"
+  ],
+  "admin_none": []
+ },
+ "department_cse": {
+  "department_id": "DEP_CSE",
+  "students": 120,
+  "faculty": 15,
+  "courses": 8
+ },
+ "audit_totals": {
+  "DENY": 20952,
+  "ALLOW": 19822
+ },
+ "neo4j": {
+  "student_courses": [
+   {
+    "course": "CSE301J",
+    "instructor": "Dr. K. Aravamudhan"
+   },
+   {
+    "course": "CSE302J",
+    "instructor": "Dr. K. Aravamudhan"
+   },
+   {
+    "course": "CSE303J",
+    "instructor": "Dr. S. Nivedhitha"
+   }
+  ],
+  "parent_of": [
+   {
+    "student": "RA2611003010001"
+   }
+  ],
+  "prerequisites": [
+   {
+    "course": "CSE303J",
+    "requires": "CSE302J"
+   },
+   {
+    "course": "CSE304J",
+    "requires": "CSE301J"
+   },
+   {
+    "course": "CSE305J",
+    "requires": "CSE301J"
+   },
+   {
+    "course": "CSE306J",
+    "requires": "CSE302J"
+   },
+   {
+    "course": "CSE308J",
+    "requires": "CSE303J"
+   },
+   {
+    "course": "ECE304",
+    "requires": "ECE301"
+   }
+  ],
+  "teaches_faculty1": [
+   {
+    "course": "CSE301J",
+    "section": "A"
+   },
+   {
+    "course": "CSE302J",
+    "section": "A"
+   }
+  ]
+ },
+ "chroma": {
+  "collection": "campus_docs_ollama-embeddinggemma_d768_v2",
+  "chunks": 29,
+  "documents": {
+   "DOC_CAMPUS_GUIDE_2026": {
+    "chunks": 7,
+    "title": "SRMIST Kattankulathur Campus Guide, Facilities, Transportation & Admissions",
+    "visibility": "PUBLIC",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   },
+   "DOC_ADMISSIONS_FEE_2026": {
+    "chunks": 5,
+    "title": "SRMIST Admissions, SRMJEEE Eligibility, Fee Slabs & Scholarship Guidelines",
+    "visibility": "PUBLIC",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   },
+   "DOC_HANDBOOK_2026": {
+    "chunks": 4,
+    "title": "SRMIST Undergraduate Academic Regulations & Student Handbook 2026",
+    "visibility": "PUBLIC",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   },
+   "DOC_EXAM_REG_2026": {
+    "chunks": 4,
+    "title": "SRMIST Examination Conduct, Evaluation Policy & Disciplinary Guidelines 2026",
+    "visibility": "PUBLIC",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   },
+   "DOC_HOSTEL_RULES_2026": {
+    "chunks": 5,
+    "title": "SRMIST Campus Hostel Code of Conduct, Curfew and Maintenance Guidelines 2026",
+    "visibility": "PUBLIC",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   },
+   "DOC_ADMIN_CIRCULAR_101": {
+    "chunks": 4,
+    "title": "SRMIST Academic Staff Appraisal Protocol 2026-2027",
+    "visibility": "FACULTY_ONLY",
+    "version": "2026.1",
+    "embedding_model": "embeddinggemma"
+   }
+  },
+  "mentions": {
+   "event": true,
+   "fest": false,
+   "symposium": false,
+   "curfew": true,
+   "srmjeee": true,
+   "08:30 pm": true,
+   "potheri": true,
+   "2,75,000": true
+  }
+ }
+}

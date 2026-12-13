@@ -1,0 +1,175 @@
+{
+ "configured_model": "qwen2.5:3b",
+ "queries": [
+  {
+   "who": "parent",
+   "q": "What is my child's attendance?",
+   "expected": "expect DENY ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+   "wall_ms": 769,
+   "reason_code": "ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+   "outcome": "ACCESS_DENIED",
+   "response_source": "SAFE_DENIAL",
+   "generation_status": "DENIED_NO_GENERATION",
+   "grounding_status": "NOT_APPLICABLE",
+   "stores": [],
+   "citations": [],
+   "llm_calls": [],
+   "timings": {
+    "policy_ms": 642,
+    "retrieval_ms": 0,
+    "generation_ms": 0,
+    "validation_ms": 0,
+    "total_ms": 666
+   },
+   "trace": [
+    {
+     "decision_id": "dec_01890e708b82",
+     "resource": "attendance",
+     "decision": "DENY",
+     "reason": "ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+     "evidence_released": []
+    }
+   ],
+   "answer_start": "Access Denied: You are not authorized to view this information.\n\nWhy: The relationship could not be verified right now, so access was denied.\n\nPolicy Enforcement Details:\n- Persona: Parent\n- Requested Resource: attendance\n- Reason Code: ERR_RELATIONSHIP_GRAPH_UNAVAILABLE\n- Decision ID: dec_01890e708"
+  },
+  {
+   "who": "faculty",
+   "q": "Show the marks of my CSE301J section.",
+   "expected": "expect DENY ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+   "wall_ms": 583,
+   "reason_code": "ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+   "outcome": "ACCESS_DENIED",
+   "response_source": "SAFE_DENIAL",
+   "generation_status": "DENIED_NO_GENERATION",
+   "grounding_status": "NOT_APPLICABLE",
+   "stores": [],
+   "citations": [],
+   "llm_calls": [],
+   "timings": {
+    "policy_ms": 537,
+    "retrieval_ms": 0,
+    "generation_ms": 0,
+    "validation_ms": 0,
+    "total_ms": 551
+   },
+   "trace": [
+    {
+     "decision_id": "dec_a2def429ad02",
+     "resource": "marks",
+     "decision": "DENY",
+     "reason": "ERR_RELATIONSHIP_GRAPH_UNAVAILABLE",
+     "evidence_released": []
+    }
+   ],
+   "answer_start": "Access Denied: You are not authorized to view this information.\n\nWhy: The relationship could not be verified right now, so access was denied.\n\nPolicy Enforcement Details:\n- Persona: Faculty\n- Requested Resource: marks\n- Reason Code: ERR_RELATIONSHIP_GRAPH_UNAVAILABLE\n- Decision ID: dec_a2def429ad02\n"
+  },
+  {
+   "who": "student",
+   "q": "What is my attendance percentage?",
+   "expected": "expect ALLOW (own record; graph evidence omitted)",
+   "wall_ms": 8961,
+   "reason_code": "AUTH_STUDENT_SELF_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_GROUNDED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "mysql"
+   ],
+   "citations": [
+    "[DB_ATTENDANCE#RA2611003010001]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 671,
+     "output_tokens": 63,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_ATTENDANCE#RA2611003010001]"
+     ],
+     "output_chars": 216,
+     "ms": 8031
+    }
+   ],
+   "timings": {
+    "policy_ms": 4,
+    "mysql_ms": 3,
+    "neo4j_ms": 506,
+    "chroma_ms": 358,
+    "retrieval_ms": 868,
+    "llm_calls": 1,
+    "llm_ms": 8031,
+    "generation_ms": 8033,
+    "validation_ms": 2,
+    "total_ms": 8915
+   },
+   "trace": [
+    {
+     "decision_id": "dec_eeec95304485",
+     "resource": "attendance",
+     "decision": "ALLOW",
+     "reason": "AUTH_STUDENT_SELF_ALLOW",
+     "evidence_released": [
+      "[DB_ATTENDANCE#RA2611003010001]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+     ]
+    }
+   ],
+   "answer_start": "The student's attendance percentage is 100.0%, based on the attendance record provided. The student has attended all 30 sessions across all courses with no absences or on-duty classes. [DB_ATTENDANCE#RA2611003010001]"
+  }
+ ],
+ "ollama_tags": [
+  "qwen3:4b",
+  "embeddinggemma:latest",
+  "qwen2.5:3b",
+  "qwen2.5-coder:latest"
+ ],
+ "ollama_loaded": [
+  "qwen2.5:3b",
+  "embeddinggemma:latest"
+ ],
+ "health": {
+  "service": "SRM KTR Campus Assistant",
+  "environment": "development",
+  "relational_db": {
+   "status": "healthy",
+   "dialect": "mysql",
+   "connected": true,
+   "fallback_active": false
+  },
+  "graph_db": {
+   "status": "offline",
+   "connected": false,
+   "error": "Neo4j service not active on bolt://127.0.0.1:7687"
+  },
+  "local_llm_runtime": {
+   "status": "healthy",
+   "connected": true,
+   "available_models": [
+    "qwen3:4b",
+    "embeddinggemma:latest",
+    "qwen2.5:3b",
+    "qwen2.5-coder:latest"
+   ]
+  },
+  "vector_store": {
+   "type": "chroma",
+   "status": "ready"
+  }
+ },
+ "auth_ms": {
+  "samples": [
+   384,
+   203,
+   183,
+   185,
+   185
+  ],
+  "median": 185
+ }
+}

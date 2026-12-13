@@ -1,0 +1,181 @@
+{
+  "ontology": "campus_ontology.owl",
+  "syntax": "valid RDF/XML",
+  "tbox": {
+    "triples": 210,
+    "classes": 22,
+    "object_properties": 13,
+    "data_properties": 14
+  },
+  "structural_problems": [],
+  "alignment_problems": [],
+  "alignment_mapping": [
+    {
+      "term": "Person",
+      "mysql_table": "users"
+    },
+    {
+      "term": "Administrator",
+      "mysql_table": "users"
+    },
+    {
+      "term": "Student",
+      "mysql_table": "students"
+    },
+    {
+      "term": "Faculty",
+      "mysql_table": "faculty"
+    },
+    {
+      "term": "Parent",
+      "mysql_table": "parents"
+    },
+    {
+      "term": "Department",
+      "mysql_table": "departments"
+    },
+    {
+      "term": "Course",
+      "mysql_table": "courses"
+    },
+    {
+      "term": "Enrollment",
+      "mysql_table": "enrollments"
+    },
+    {
+      "term": "ENROLLED_IN",
+      "mysql_table": "enrollments"
+    },
+    {
+      "term": "Attendance",
+      "mysql_table": "attendance"
+    },
+    {
+      "term": "HAS_ATTENDANCE",
+      "mysql_table": "attendance"
+    },
+    {
+      "term": "MarkRecord",
+      "mysql_table": "marks"
+    },
+    {
+      "term": "FeeRecord",
+      "mysql_table": "fees"
+    },
+    {
+      "term": "PayrollRecord",
+      "mysql_table": "payroll"
+    },
+    {
+      "term": "HAS_PAYROLL_RECORD",
+      "mysql_table": "payroll"
+    },
+    {
+      "term": "InstitutionalDocument",
+      "mysql_table": "institutional_documents"
+    },
+    {
+      "term": "AdminDuty",
+      "mysql_table": "admin_duty_grants"
+    },
+    {
+      "term": "HAS_DUTY",
+      "mysql_table": "admin_duty_grants"
+    },
+    {
+      "term": "PARENT_OF",
+      "mysql_table": "guardian_links"
+    },
+    {
+      "term": "TEACHES",
+      "mysql_table": "teaching_assignments"
+    },
+    {
+      "term": "HAS_PREREQUISITE",
+      "mysql_table": "course_prerequisites"
+    },
+    {
+      "term": "Student",
+      "neo4j_label": "Student"
+    },
+    {
+      "term": "Faculty",
+      "neo4j_label": "Faculty"
+    },
+    {
+      "term": "Parent",
+      "neo4j_label": "Parent"
+    },
+    {
+      "term": "Department",
+      "neo4j_label": "Department"
+    },
+    {
+      "term": "Course",
+      "neo4j_label": "Course"
+    },
+    {
+      "term": "PARENT_OF",
+      "neo4j_relationship": "PARENT_OF"
+    },
+    {
+      "term": "ENROLLED_IN",
+      "neo4j_relationship": "ENROLLED_IN"
+    },
+    {
+      "term": "TEACHES",
+      "neo4j_relationship": "TEACHES"
+    },
+    {
+      "term": "BELONGS_TO",
+      "neo4j_relationship": "BELONGS_TO"
+    },
+    {
+      "term": "OFFERED_BY",
+      "neo4j_relationship": "OFFERED_BY"
+    },
+    {
+      "term": "HAS_PREREQUISITE",
+      "neo4j_relationship": "HAS_PREREQUISITE"
+    }
+  ],
+  "instances_loaded": {
+    "Department": 5,
+    "Student": 220,
+    "Faculty": 32,
+    "Parent": 220,
+    "Course": 20,
+    "PARENT_OF": 220,
+    "TEACHES": 40,
+    "ENROLLED_IN": 879,
+    "BELONGS_TO": 252,
+    "OFFERED_BY": 20,
+    "HAS_PREREQUISITE": 6
+  },
+  "inferred": {
+    "type_from_subclass": 969,
+    "type_from_domain_range": 0,
+    "inverse": 260,
+    "transitive": 1
+  },
+  "consistency_problems": [],
+  "queries": {
+    "all_prerequisites_of_CSE308J (transitive, inferred)": [
+      "CSE302J",
+      "CSE303J"
+    ],
+    "children_of_PAR_001 (via inferred CHILD_OF inverse)": [
+      "Student_RA2611003010001"
+    ],
+    "instructors_teaching_a_prerequisite_of_CSE308J (multi-hop)": [
+      "Faculty_FAC_CSE_101",
+      "Faculty_FAC_CSE_102",
+      "Faculty_FAC_CSE_105",
+      "Faculty_FAC_CSE_106"
+    ],
+    "number_of_individuals_inferred_as_Person": [
+      "472"
+    ]
+  },
+  "valid": true
+}

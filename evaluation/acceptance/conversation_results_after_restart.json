@@ -1,0 +1,12 @@
+[
+ {
+  "check": "after API restart: history still there",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "after API restart: follow-up still resolves to own record",
+  "result": "PASS",
+  "detail": "['[DB_MARKS#RA2611003010001]', '[GRAPH_ACADEMIC_NETWORK#RA2611003010001]', '[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]']"
+ }
+]

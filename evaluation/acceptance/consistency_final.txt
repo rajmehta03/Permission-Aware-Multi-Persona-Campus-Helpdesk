@@ -1,0 +1,15 @@
+Relational store: MYSQL  vs  Neo4j
+  [OK ] Student              relational=220   graph=220  
+  [OK ] Parent               relational=220   graph=220  
+  [OK ] Faculty              relational=32    graph=32   
+  [OK ] Course               relational=20    graph=20   
+  [OK ] Department           relational=5     graph=5    
+  [OK ] PARENT_OF (active)   relational=220   graph=220  
+  [OK ] TEACHES              relational=40    graph=40   
+  [OK ] ENROLLED_IN          relational=879   graph=879  
+  [OK ] BELONGS_TO (student) relational=220   graph=220  
+  [OK ] BELONGS_TO (faculty) relational=32    graph=32   
+  [OK ] OFFERED_BY           relational=20    graph=20   
+  [OK ] HAS_PREREQUISITE     relational=6     graph=6    
+Last graph sync: run 35 DRY_RUN IN_SYNC at 2026-11-20T22:05:26
+RESULT: CONSISTENT

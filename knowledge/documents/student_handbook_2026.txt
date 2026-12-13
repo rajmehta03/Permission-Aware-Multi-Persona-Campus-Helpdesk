@@ -1,0 +1,30 @@
+SRM INSTITUTE OF SCIENCE AND TECHNOLOGY
+Department of Computer Science and Engineering
+Academic Regulations & Student Handbook 2026-2027
+
+Document ID: DOC_HANDBOOK_2026
+Visibility: PUBLIC
+
+1. Minimum Attendance Requirement
+Every undergraduate student registered for a theory, laboratory, or integrated course must secure a minimum aggregate attendance of 75% in each course to be eligible to appear for the End Semester Examinations.
+Students who secure an aggregate attendance between 65% and 74% due to medical emergencies or authorized official duty (OD) participation in recognized technical/sports events may apply for condonation. Condonation requests must be endorsed by the Faculty Advisor and approved by the Head of the Department (HOD) along with the requisite condonation fee.
+Students securing less than 65% attendance under any circumstances will NOT be eligible for condonation and will be awarded the 'W' (Withdrawn / Lack of Attendance) grade. Such students must re-register and repeat the course in a subsequent semester or summer term.
+
+2. Grading and Assessment System
+The continuous internal evaluation comprises Cycle Test 1 (15%), Cycle Test 2 (15%), Model Examination (15%), and Surprise Quizzes/Assignments (5%), accounting for a total 50% internal weightage. The End Semester Examination carries 50% weightage.
+A student must obtain a minimum of 45% marks in the End Semester Examination and an overall combined score of 50% to secure a passing grade in any undergraduate course.
+Grade Point Average (GPA) is computed on a 10-point scale:
+- O (Outstanding): 10 grade points (91-100 marks)
+- A+ (Excellent): 9 grade points (81-90 marks)
+- A (Very Good): 8 grade points (71-80 marks)
+- B+ (Good): 7 grade points (61-70 marks)
+- B (Above Average): 6 grade points (56-60 marks)
+- C (Pass): 5 grade points (50-55 marks)
+- F (Fail): 0 grade points (< 50 marks)
+- W (Lack of Attendance): 0 grade points
+
+3. Student Timetable & Class Hours
+Regular academic instructional hours at Tech Park commence at 08:45 AM and conclude at 04:30 PM, Monday through Friday. Each instructional period spans 50 minutes with a 10-minute interval between adjacent blocks. The lunch recess is scheduled from 12:40 PM to 01:30 PM.
+
+4. On-Duty (OD) Claim Procedure
+Applications for On-Duty (OD) status must be submitted within 3 working days from the conclusion of the event through the Student Academia Portal, accompanied by official certificates of participation or event sponsorship letters.

@@ -1,0 +1,645 @@
+{
+ "configured_model": "qwen2.5:3b",
+ "queries": [
+  {
+   "who": "student",
+   "q": "What is my attendance percentage?",
+   "expected": "MySQL",
+   "wall_ms": 14443,
+   "reason_code": "AUTH_STUDENT_SELF_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_REGENERATED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "mysql"
+   ],
+   "citations": [
+    "[DB_ATTENDANCE#RA2611003010001]",
+    "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 654,
+     "output_tokens": 67,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_ATTENDANCE#RA2611003010001]"
+     ],
+     "output_chars": 259,
+     "ms": 8215
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 758,
+     "output_tokens": 56,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_ATTENDANCE#RA2611003010001]"
+     ],
+     "output_chars": 170,
+     "ms": 5568
+    }
+   ],
+   "timings": {
+    "policy_ms": 42,
+    "mysql_ms": 5,
+    "neo4j_ms": 4,
+    "chroma_ms": 483,
+    "retrieval_ms": 494,
+    "llm_calls": 2,
+    "llm_ms": 13783,
+    "generation_ms": 13806,
+    "validation_ms": 23,
+    "total_ms": 14388
+   },
+   "trace": [
+    {
+     "decision_id": "dec_b745b1927ce4",
+     "resource": "attendance",
+     "decision": "ALLOW",
+     "reason": "AUTH_STUDENT_SELF_ALLOW",
+     "evidence_released": [
+      "[DB_ATTENDANCE#RA2611003010001]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ]
+    }
+   ],
+   "answer_start": "The student's attendance percentage is 100.0%, as calculated from the total sessions conducted (30) and the total present classes (30) in [DB_ATTENDANCE#RA2611003010001]."
+  },
+  {
+   "who": "student",
+   "q": "Who teaches my course?",
+   "expected": "Neo4j + MySQL",
+   "wall_ms": 23281,
+   "reason_code": "AUTH_STUDENT_SELF_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_REGENERATED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "mysql",
+    "neo4j"
+   ],
+   "citations": [
+    "[DB_PROFILE#RA2611003010001]",
+    "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 730,
+     "output_tokens": 102,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_PROFILE#RA2611003010001]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ],
+     "output_chars": 337,
+     "ms": 10833
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 896,
+     "output_tokens": 133,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[CSE301J#DOC_COURSE_DESCRIPTION#CSE302J#DOC_COURSE_DESCRIPTION]",
+      "[DB_PROFILE#RA2611003010001]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ],
+     "output_chars": 347,
+     "ms": 12371
+    }
+   ],
+   "timings": {
+    "policy_ms": 6,
+    "mysql_ms": 4,
+    "neo4j_ms": 4,
+    "chroma_ms": 0,
+    "retrieval_ms": 8,
+    "llm_calls": 2,
+    "llm_ms": 23204,
+    "generation_ms": 23207,
+    "validation_ms": 3,
+    "total_ms": 23233
+   },
+   "trace": [
+    {
+     "decision_id": "dec_3e7754236194",
+     "resource": "student_profile",
+     "decision": "ALLOW",
+     "reason": "AUTH_STUDENT_SELF_ALLOW",
+     "evidence_released": [
+      "[DB_PROFILE#RA2611003010001]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ]
+    }
+   ],
+   "answer_start": "[GRAPH_ACADEMIC_NETWORK#RA2611003010001] Dr. K. Aravamudhan teaches the course CSE301J - Formal Language & Automata Theory. [GRAPH_ACADEMIC_NETWORK#RA2611003010001] Dr. K. Aravamudhan also teaches the course CSE302J - Database Management Systems. [GRAPH_ACADEMIC_NETWORK#RA2611003010001] Dr. S. Nivedhitha "
+  },
+  {
+   "who": "guest",
+   "q": "What are the hostel curfew rules?",
+   "expected": "ChromaDB",
+   "wall_ms": 19967,
+   "reason_code": "AUTH_PUBLIC_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_GROUNDED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "chromadb"
+   ],
+   "citations": [
+    "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c02]",
+    "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c03]",
+    "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c05]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 757,
+     "output_tokens": 229,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c02]",
+      "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c03]"
+     ],
+     "output_chars": 988,
+     "ms": 19428
+    }
+   ],
+   "timings": {
+    "policy_ms": 7,
+    "mysql_ms": 0,
+    "neo4j_ms": 0,
+    "chroma_ms": 471,
+    "retrieval_ms": 471,
+    "llm_calls": 1,
+    "llm_ms": 19428,
+    "generation_ms": 19450,
+    "validation_ms": 22,
+    "total_ms": 19941
+   },
+   "trace": [
+    {
+     "decision_id": "dec_2cc7bb5c55f8",
+     "resource": "hostel_rules",
+     "decision": "ALLOW",
+     "reason": "AUTH_PUBLIC_ALLOW",
+     "evidence_released": [
+      "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c02]",
+      "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c03]",
+      "[DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026_c05]"
+     ]
+    }
+   ],
+   "answer_start": "The hostel curfew rules for SRM Institute of Science and Technology (SRMIST) are as follows:\n\nFor Men's Hostels:\n- Mandatory night gate closure and biometric verification is at 08:30 PM on weekdays (Monday to Friday) and 09:00 PM on Saturdays and Sundays. [DOC_HOSTEL_RULES_2026#DOC_HOSTEL_RULES_2026"
+  },
+  {
+   "who": "student",
+   "q": "Am I eligible to write the end-semester exams based on my attendance?",
+   "expected": "MySQL + ChromaDB (hybrid)",
+   "wall_ms": 25040,
+   "reason_code": "AUTH_STUDENT_SELF_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "VERIFIED_RECORD_FALLBACK",
+   "generation_status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "chromadb",
+    "mysql"
+   ],
+   "citations": [
+    "[DB_ATTENDANCE#RA2611003010001]",
+    "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 879,
+     "output_tokens": 171,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_ATTENDANCE#RA2611003010001]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]"
+     ],
+     "output_chars": 630,
+     "ms": 13844
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 1007,
+     "output_tokens": 106,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_ATTENDANCE#RA2611003010001]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]"
+     ],
+     "output_chars": 360,
+     "ms": 10587
+    }
+   ],
+   "timings": {
+    "policy_ms": 5,
+    "mysql_ms": 2,
+    "neo4j_ms": 2,
+    "chroma_ms": 533,
+    "retrieval_ms": 538,
+    "llm_calls": 2,
+    "llm_ms": 24431,
+    "generation_ms": 24458,
+    "validation_ms": 27,
+    "total_ms": 25010
+   },
+   "trace": [
+    {
+     "decision_id": "dec_a97853f0ae29",
+     "resource": "attendance",
+     "decision": "ALLOW",
+     "reason": "AUTH_STUDENT_SELF_ALLOW",
+     "evidence_released": [
+      "[DB_ATTENDANCE#RA2611003010001]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ]
+    }
+   ],
+   "answer_start": "Note: the language model's answer could not be fully verified against the authorised records, so the verified records are shown directly instead.\n\nBased on official and verified institutional records:\n\n**Verified Student Attendance Record** [DB_ATTENDANCE#RA2611003010001]:\n- Student Attendance Summa"
+  },
+  {
+   "who": "guest",
+   "q": "What are the prerequisites of CSE308J and who teaches them?",
+   "expected": "Neo4j multi-hop",
+   "wall_ms": 32820,
+   "reason_code": "AUTH_PUBLIC_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_REGENERATED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "neo4j"
+   ],
+   "citations": [
+    "[GRAPH_PREREQUISITE#CSE308J]",
+    "[GRAPH_COURSE_CONTEXT#CSE308J]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 757,
+     "output_tokens": 126,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[GRAPH_COURSE_CONTEXT#CSE308J]",
+      "[GRAPH_PREREQUISITE#CSE308J]"
+     ],
+     "output_chars": 394,
+     "ms": 14102
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 880,
+     "output_tokens": 204,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[GRAPH_COURSE_CONTEXT#CSE308J]",
+      "[GRAPH_PREREQUISITE#CSE308J]"
+     ],
+     "output_chars": 655,
+     "ms": 18165
+    }
+   ],
+   "timings": {
+    "policy_ms": 4,
+    "mysql_ms": 0,
+    "neo4j_ms": 8,
+    "chroma_ms": 463,
+    "retrieval_ms": 472,
+    "llm_calls": 2,
+    "llm_ms": 32267,
+    "generation_ms": 32289,
+    "validation_ms": 22,
+    "total_ms": 32775
+   },
+   "trace": [
+    {
+     "decision_id": "dec_3e68148034c3",
+     "resource": "campus_policies",
+     "decision": "ALLOW",
+     "reason": "AUTH_PUBLIC_ALLOW",
+     "evidence_released": [
+      "[GRAPH_COURSE_CONTEXT#CSE308J]",
+      "[GRAPH_PREREQUISITE#CSE308J]"
+     ]
+    }
+   ],
+   "answer_start": "[GRAPH_PREREQUISITE#CSE308J] The prerequisites of CSE308J are CSE303J - Computer Networks (4 credits) and CSE302J - Database Management Systems (4 credits). The instructors teaching these prerequisites are as follows: for CSE303J - Computer Networks (4 credits), Dr. S. Nivedhitha (section A) and Dr. T. "
+  },
+  {
+   "who": "parent",
+   "q": "How is my child performing academically?",
+   "expected": "MySQL (ReBAC via MySQL + Neo4j)",
+   "wall_ms": 27295,
+   "reason_code": "AUTH_PARENT_LINKED_CHILD_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "VERIFIED_RECORD_FALLBACK",
+   "generation_status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "mysql"
+   ],
+   "citations": [
+    "[DB_MARKS#RA2611003010001]",
+    "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 605,
+     "output_tokens": 139,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_MARKS#RA2611003010001]"
+     ],
+     "output_chars": 430,
+     "ms": 11248
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 698,
+     "output_tokens": 178,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_MARKS#RA2611003010001]"
+     ],
+     "output_chars": 483,
+     "ms": 15492
+    }
+   ],
+   "timings": {
+    "policy_ms": 16,
+    "mysql_ms": 2,
+    "neo4j_ms": 3,
+    "chroma_ms": 482,
+    "retrieval_ms": 489,
+    "llm_calls": 2,
+    "llm_ms": 26740,
+    "generation_ms": 26743,
+    "validation_ms": 3,
+    "total_ms": 27261
+   },
+   "trace": [
+    {
+     "decision_id": "dec_7b054cf82009",
+     "resource": "marks",
+     "decision": "ALLOW",
+     "reason": "AUTH_PARENT_LINKED_CHILD_ALLOW",
+     "evidence_released": [
+      "[DB_MARKS#RA2611003010001]",
+      "[GRAPH_ACADEMIC_NETWORK#RA2611003010001]"
+     ]
+    }
+   ],
+   "answer_start": "Note: the language model's answer could not be fully verified against the authorised records, so the verified records are shown directly instead.\n\nBased on official and verified institutional records:\n\n**Official Course Assessment Marks** [DB_MARKS#RA2611003010001]:\n- Academic progress summary for R"
+  },
+  {
+   "who": "admin_hr",
+   "q": "Who earns more, FAC_CSE_101 or FAC_CSE_102?",
+   "expected": "MySQL (two authorised parts)",
+   "wall_ms": 26907,
+   "reason_code": "AUTH_ADMIN_PAYROLL_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "QWEN_GENERATED",
+   "generation_status": "LLM_REGENERATED",
+   "grounding_status": "GROUNDED",
+   "stores": [
+    "mysql"
+   ],
+   "citations": [
+    "[DB_PAYROLL#FAC_CSE_101]",
+    "[DB_PAYROLL#FAC_CSE_102]"
+   ],
+   "llm_calls": [
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 909,
+     "output_tokens": 165,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_PAYROLL#FAC_CSE_101]",
+      "[DB_PAYROLL#FAC_CSE_102]"
+     ],
+     "output_chars": 343,
+     "ms": 13753
+    },
+    {
+     "model_requested": "qwen2.5:3b",
+     "model_reported_by_ollama": "qwen2.5:3b",
+     "prompt_tokens": 1018,
+     "output_tokens": 138,
+     "done_reason": "stop",
+     "evidence_tags_in_prompt": [
+      "[DB_PAYROLL#FAC_CSE_101]",
+      "[DB_PAYROLL#FAC_CSE_102]"
+     ],
+     "output_chars": 308,
+     "ms": 13031
+    }
+   ],
+   "timings": {
+    "policy_ms": 16,
+    "mysql_ms": 5,
+    "neo4j_ms": 0,
+    "chroma_ms": 0,
+    "retrieval_ms": 7,
+    "llm_calls": 2,
+    "llm_ms": 26784,
+    "generation_ms": 26807,
+    "validation_ms": 23,
+    "total_ms": 26851
+   },
+   "trace": [
+    {
+     "decision_id": "dec_59e988855e84",
+     "resource": "payroll",
+     "decision": "ALLOW",
+     "reason": "AUTH_ADMIN_PAYROLL_ALLOW",
+     "evidence_released": [
+      "[DB_PAYROLL#FAC_CSE_101]"
+     ]
+    },
+    {
+     "decision_id": "dec_68f1006061b1",
+     "resource": "payroll",
+     "decision": "ALLOW",
+     "reason": "AUTH_ADMIN_PAYROLL_ALLOW",
+     "evidence_released": [
+      "[DB_PAYROLL#FAC_CSE_102]"
+     ]
+    }
+   ],
+   "answer_start": "[DB_PAYROLL#FAC_CSE_101] Dr. K. Aravamudhan earns a Net Salary of Rs.132250.0 in August 2026, September 2026, and October 2026. [DB_PAYROLL#FAC_CSE_102] Dr. S. Nivedhitha earns a Net Salary of Rs.97750.0 in August 2026, September 2026, and October 2026. Therefore, Dr. K. Aravamudhan earns more than Dr. S."
+  },
+  {
+   "who": "faculty",
+   "q": "Which students have attendance below 75%?",
+   "expected": "MySQL (computed, no model)",
+   "wall_ms": 691,
+   "reason_code": "AUTH_FACULTY_ASSIGNED_COURSE_ALLOW",
+   "outcome": "SUCCESS",
+   "response_source": "VERIFIED_RECORD_TABLE",
+   "generation_status": "BACKEND_RECORD_TABLE",
+   "grounding_status": "COMPUTED_FROM_VERIFIED_RECORDS",
+   "stores": [
+    "mysql"
+   ],
+   "citations": [
+    "[DB_COURSE_ATTENDANCE#CSE301J]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+    "[DOC_ADMIN_CIRCULAR_101#DOC_ADMIN_CIRCULAR_101_c03]",
+    "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]",
+    "[DB_COURSE_ATTENDANCE#CSE302J]"
+   ],
+   "llm_calls": [],
+   "timings": {
+    "policy_ms": 33,
+    "mysql_ms": 19,
+    "neo4j_ms": 5,
+    "chroma_ms": 573,
+    "retrieval_ms": 598,
+    "generation_ms": 7,
+    "validation_ms": 7,
+    "total_ms": 662
+   },
+   "trace": [
+    {
+     "decision_id": "dec_6bbecd621ac8",
+     "resource": "attendance",
+     "decision": "ALLOW",
+     "reason": "AUTH_FACULTY_ASSIGNED_COURSE_ALLOW",
+     "evidence_released": [
+      "[DB_COURSE_ATTENDANCE#CSE301J]",
+      "[DOC_ADMIN_CIRCULAR_101#DOC_ADMIN_CIRCULAR_101_c03]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+     ]
+    },
+    {
+     "decision_id": "dec_2e576524a239",
+     "resource": "attendance",
+     "decision": "ALLOW",
+     "reason": "AUTH_FACULTY_ASSIGNED_COURSE_ALLOW",
+     "evidence_released": [
+      "[DB_COURSE_ATTENDANCE#CSE302J]",
+      "[DOC_ADMIN_CIRCULAR_101#DOC_ADMIN_CIRCULAR_101_c03]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c01]",
+      "[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]"
+     ]
+    }
+   ],
+   "answer_start": "Computed from the verified attendance records of your sections (below 75%):\n\n**CSE301J** [DB_COURSE_ATTENDANCE#CSE301J]: 0 of 60 students with attendance below 75%.\n\n**CSE302J** [DB_COURSE_ATTENDANCE#CSE302J]: 0 of 60 students with attendance below 75%."
+  },
+  {
+   "who": "student",
+   "q": "Show the marks of RA2611003010002.",
+   "expected": "denied (no store, no model)",
+   "wall_ms": 31,
+   "reason_code": "ERR_CROSS_STUDENT_ACCESS_FORBIDDEN",
+   "outcome": "ACCESS_DENIED",
+   "response_source": "SAFE_DENIAL",
+   "generation_status": "DENIED_NO_GENERATION",
+   "grounding_status": "NOT_APPLICABLE",
+   "stores": [],
+   "citations": [],
+   "llm_calls": [],
+   "timings": {
+    "policy_ms": 4,
+    "retrieval_ms": 0,
+    "generation_ms": 0,
+    "validation_ms": 0,
+    "total_ms": 9
+   },
+   "trace": [
+    {
+     "decision_id": "dec_b4667ad84b8e",
+     "resource": "marks",
+     "decision": "DENY",
+     "reason": "ERR_CROSS_STUDENT_ACCESS_FORBIDDEN",
+     "evidence_released": []
+    }
+   ],
+   "answer_start": "Access Denied: You are not authorized to view this information.\n\nWhy: Students can only view their own records.\n\nPolicy Enforcement Details:\n- Persona: Student\n- Requested Resource: marks\n- Reason Code: ERR_CROSS_STUDENT_ACCESS_FORBIDDEN\n- Decision ID: dec_b4667ad84b8e\n\nAll access requests are gover"
+  }
+ ],
+ "ollama_tags": [
+  "qwen3:4b",
+  "embeddinggemma:latest",
+  "qwen2.5:3b",
+  "qwen2.5-coder:latest"
+ ],
+ "ollama_loaded": [
+  "qwen2.5:3b",
+  "embeddinggemma:latest"
+ ],
+ "health": {
+  "service": "SRM KTR Campus Assistant",
+  "environment": "development",
+  "relational_db": {
+   "status": "healthy",
+   "dialect": "mysql",
+   "connected": true,
+   "fallback_active": false
+  },
+  "graph_db": {
+   "status": "healthy",
+   "connected": true,
+   "uri": "bolt://127.0.0.1:7687"
+  },
+  "local_llm_runtime": {
+   "status": "healthy",
+   "connected": true,
+   "available_models": [
+    "qwen3:4b",
+    "embeddinggemma:latest",
+    "qwen2.5:3b",
+    "qwen2.5-coder:latest"
+   ]
+  },
+  "vector_store": {
+   "type": "chroma",
+   "status": "ready"
+  }
+ },
+ "auth_ms": {
+  "samples": [
+   306,
+   240,
+   186,
+   186,
+   184
+  ],
+  "median": 186
+ }
+}

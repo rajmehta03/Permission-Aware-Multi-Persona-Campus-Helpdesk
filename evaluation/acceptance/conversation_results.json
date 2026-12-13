@@ -1,0 +1,122 @@
+[
+ {
+  "check": "turn 1: own attendance",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "turn 2 follow-up resolves to own marks",
+  "result": "PASS",
+  "detail": "['[DB_MARKS#RA2611003010001]', '[GRAPH_ACADEMIC_NETWORK#RA2611003010001]', '[DOC_HANDBOOK_2026#DOC_HANDBOOK_2026_c02]']"
+ },
+ {
+  "check": "turn 3 topic change routed to profile/courses",
+  "result": "PASS",
+  "detail": "['[DB_PROFILE#RA2611003010001]', '[GRAPH_ACADEMIC_NETWORK#RA2611003010001]']"
+ },
+ {
+  "check": "follow-up to another student is denied",
+  "result": "PASS",
+  "detail": "ERR_CROSS_STUDENT_ACCESS_FORBIDDEN"
+ },
+ {
+  "check": "continue: conversation listed with its turns",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "history holds all 4 questions with timestamps",
+  "result": "PASS",
+  "detail": "8 messages"
+ },
+ {
+  "check": "search finds it by a question word",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "another student's search never returns it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "rename own conversation",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "other student cannot read it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "other student cannot rename it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "other student cannot post into it (persona change mid-conversation)",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "other student cannot delete it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "parent cannot read it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "parent cannot rename it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "parent cannot post into it (persona change mid-conversation)",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "parent cannot delete it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "new conversation does not inherit old follow-up context",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "token rejected after logout",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "history survives logout and login",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "second guest cannot open the first guest's conversation",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "second guest's history is empty of it",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "clear conversation",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "delete own conversation",
+  "result": "PASS",
+  "detail": ""
+ }
+]

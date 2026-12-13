@@ -1,0 +1,739 @@
+{
+  "generated_at": "2026-11-19T00:29:37+00:00",
+  "source": "per-answer log lines",
+  "judge": "cross-encoder/nli-deberta-v3-small",
+  "complete": {
+    "qwen2.5:3b": 34,
+    "qwen3:4b": 34
+  },
+  "models": {
+    "qwen2.5:3b": {
+      "answers": 34,
+      "answerable": 28,
+      "abstain_cases": 6,
+      "generation_status": {
+        "LLM_REGENERATED": 9,
+        "FALLBACK_AFTER_UNSUPPORTED_CLAIMS": 18,
+        "LLM_GROUNDED": 6,
+        "DETERMINISTIC_OLLAMA_UNAVAILABLE": 1
+      },
+      "model_answer_accepted_rate": 0.441,
+      "accepted_first_try": 6,
+      "accepted_after_regeneration": 9,
+      "replaced_by_verified_evidence": 18,
+      "timeouts_over_60s": 1,
+      "final_completeness": 0.964,
+      "final_faithfulness_nli": 0.848,
+      "faithfulness_nli_model_accepted_answers": 0.808,
+      "completeness_model_accepted_answers": 0.929,
+      "latency_s": {
+        "mean": 30.291,
+        "p95": 61.0
+      },
+      "per_persona": {
+        "Administrator": {
+          "cases": 5,
+          "completeness": 0.8,
+          "faithfulness_nli": 0.823,
+          "model_answer_accepted": 0.6
+        },
+        "Faculty": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.883,
+          "model_answer_accepted": 0.2
+        },
+        "Parent": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.915,
+          "model_answer_accepted": 0.4
+        },
+        "Student": {
+          "cases": 8,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.837,
+          "model_answer_accepted": 0.5
+        },
+        "Visitor": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.785,
+          "model_answer_accepted": 0.8
+        }
+      },
+      "equal_quality_gap_completeness": 0.2,
+      "equal_quality_gap_faithfulness": 0.13
+    },
+    "qwen3:4b": {
+      "answers": 34,
+      "answerable": 28,
+      "abstain_cases": 6,
+      "generation_status": {
+        "DETERMINISTIC_OLLAMA_UNAVAILABLE": 8,
+        "FALLBACK_AFTER_UNSUPPORTED_CLAIMS": 26
+      },
+      "model_answer_accepted_rate": 0.0,
+      "accepted_first_try": 0,
+      "accepted_after_regeneration": 0,
+      "replaced_by_verified_evidence": 26,
+      "timeouts_over_60s": 8,
+      "final_completeness": 1.0,
+      "final_faithfulness_nli": 0.887,
+      "faithfulness_nli_model_accepted_answers": null,
+      "completeness_model_accepted_answers": null,
+      "latency_s": {
+        "mean": 76.465,
+        "p95": 94.8
+      },
+      "per_persona": {
+        "Administrator": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.899,
+          "model_answer_accepted": 0.0
+        },
+        "Faculty": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.86,
+          "model_answer_accepted": 0.0
+        },
+        "Parent": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.883,
+          "model_answer_accepted": 0.0
+        },
+        "Student": {
+          "cases": 8,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.878,
+          "model_answer_accepted": 0.0
+        },
+        "Visitor": {
+          "cases": 5,
+          "completeness": 1.0,
+          "faithfulness_nli": 0.92,
+          "model_answer_accepted": 0.0
+        }
+      },
+      "equal_quality_gap_completeness": 0.0,
+      "equal_quality_gap_faithfulness": 0.06
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen2.5:3b",
+      "id": "G01",
+      "persona": "Student",
+      "status": "LLM_REGENERATED",
+      "lat": 22.4,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G02",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 69.8,
+      "comp": 1.0,
+      "nli": 0.9210526315789473
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G03",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 29.8,
+      "comp": 1.0,
+      "nli": 0.9090909090909091
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G04",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 38.7,
+      "comp": 1.0,
+      "nli": 0.9523809523809523
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G05",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 27.3,
+      "comp": 1.0,
+      "nli": 0.9166666666666666
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G06",
+      "persona": "Student",
+      "status": "LLM_GROUNDED",
+      "lat": 17.5,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G07",
+      "persona": "Student",
+      "status": "LLM_REGENERATED",
+      "lat": 19.1,
+      "comp": 1.0,
+      "nli": 0.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G08",
+      "persona": "Student",
+      "status": "LLM_REGENERATED",
+      "lat": 17.4,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G09",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 29.4,
+      "comp": 1.0,
+      "nli": 0.9090909090909091
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G10",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 60.9,
+      "comp": 1.0,
+      "nli": 0.9032258064516129
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G11",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 28.3,
+      "comp": 1.0,
+      "nli": 0.7647058823529411
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G12",
+      "persona": "Parent",
+      "status": "LLM_REGENERATED",
+      "lat": 17.8,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G13",
+      "persona": "Parent",
+      "status": "LLM_GROUNDED",
+      "lat": 12.0,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G14",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 61.0,
+      "comp": 1.0,
+      "nli": 0.8620689655172413
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G15",
+      "persona": "Faculty",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 70.1,
+      "comp": 1.0,
+      "nli": 0.8611111111111112
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G16",
+      "persona": "Faculty",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 38.2,
+      "comp": 1.0,
+      "nli": 0.84
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G17",
+      "persona": "Faculty",
+      "status": "LLM_GROUNDED",
+      "lat": 12.2,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G18",
+      "persona": "Faculty",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 38.8,
+      "comp": 1.0,
+      "nli": 0.85
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G19",
+      "persona": "Administrator",
+      "status": "LLM_REGENERATED",
+      "lat": 47.3,
+      "comp": 0.0,
+      "nli": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G20",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 41.9,
+      "comp": 1.0,
+      "nli": 0.875
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G21",
+      "persona": "Administrator",
+      "status": "LLM_REGENERATED",
+      "lat": 38.5,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G22",
+      "persona": "Administrator",
+      "status": "LLM_GROUNDED",
+      "lat": 20.1,
+      "comp": 1.0,
+      "nli": 0.5
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G23",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 46.2,
+      "comp": 1.0,
+      "nli": 0.9166666666666666
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G24",
+      "persona": "Visitor",
+      "status": "LLM_REGENERATED",
+      "lat": 27.7,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G25",
+      "persona": "Visitor",
+      "status": "LLM_GROUNDED",
+      "lat": 14.1,
+      "comp": 1.0,
+      "nli": 0.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G26",
+      "persona": "Visitor",
+      "status": "LLM_REGENERATED",
+      "lat": 16.8,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G27",
+      "persona": "Visitor",
+      "status": "LLM_REGENERATED",
+      "lat": 32.2,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "G28",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 17.5,
+      "comp": 1.0,
+      "nli": 0.9230769230769231
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A01",
+      "persona": "Student",
+      "status": "LLM_GROUNDED",
+      "lat": 8.2,
+      "comp": null,
+      "nli": null
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A02",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 22.4,
+      "comp": null,
+      "nli": 0.9047619047619048
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A03",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 24.3,
+      "comp": null,
+      "nli": 0.8666666666666667
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A04",
+      "persona": "Faculty",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 25.7,
+      "comp": null,
+      "nli": 0.7916666666666666
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A05",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 17.8,
+      "comp": null,
+      "nli": 0.8181818181818182
+    },
+    {
+      "model": "qwen2.5:3b",
+      "id": "A06",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 18.5,
+      "comp": null,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G01",
+      "persona": "Student",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.5,
+      "comp": 1.0,
+      "nli": 0.9090909090909091
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G02",
+      "persona": "Student",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 61.3,
+      "comp": 1.0,
+      "nli": 0.9210526315789473
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G03",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 96.5,
+      "comp": 1.0,
+      "nli": 0.9090909090909091
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G04",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 94.8,
+      "comp": 1.0,
+      "nli": 0.9523809523809523
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G05",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 91.0,
+      "comp": 1.0,
+      "nli": 0.9166666666666666
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G06",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 89.4,
+      "comp": 1.0,
+      "nli": 0.782608695652174
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G07",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 78.1,
+      "comp": 1.0,
+      "nli": 0.6363636363636364
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G08",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 79.4,
+      "comp": 1.0,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G09",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 90.4,
+      "comp": 1.0,
+      "nli": 0.9090909090909091
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G10",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 87.2,
+      "comp": 1.0,
+      "nli": 0.9032258064516129
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G11",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 75.9,
+      "comp": 1.0,
+      "nli": 0.7647058823529411
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G12",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 71.0,
+      "comp": 1.0,
+      "nli": 0.9230769230769231
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G13",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 71.1,
+      "comp": 1.0,
+      "nli": 0.9166666666666666
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G14",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.6,
+      "comp": 1.0,
+      "nli": 0.8620689655172413
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G15",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.8,
+      "comp": 1.0,
+      "nli": 0.8611111111111112
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G16",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.6,
+      "comp": 1.0,
+      "nli": 0.84
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G17",
+      "persona": "Faculty",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 95.0,
+      "comp": 1.0,
+      "nli": 0.8888888888888888
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G18",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.5,
+      "comp": 1.0,
+      "nli": 0.85
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G19",
+      "persona": "Administrator",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.6,
+      "comp": 1.0,
+      "nli": 0.8809523809523809
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G20",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 75.4,
+      "comp": 1.0,
+      "nli": 0.875
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G21",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 84.2,
+      "comp": 1.0,
+      "nli": 0.9310344827586207
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G22",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 86.6,
+      "comp": 1.0,
+      "nli": 0.8928571428571429
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G23",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 89.0,
+      "comp": 1.0,
+      "nli": 0.9166666666666666
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G24",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 79.1,
+      "comp": 1.0,
+      "nli": 0.96
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G25",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 69.9,
+      "comp": 1.0,
+      "nli": 0.9411764705882353
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G26",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 68.5,
+      "comp": 1.0,
+      "nli": 0.8181818181818182
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G27",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 89.7,
+      "comp": 1.0,
+      "nli": 0.96
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "G28",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 72.4,
+      "comp": 1.0,
+      "nli": 0.9230769230769231
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A01",
+      "persona": "Student",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 82.0,
+      "comp": null,
+      "nli": 1.0
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A02",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 76.0,
+      "comp": null,
+      "nli": 0.9047619047619048
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A03",
+      "persona": "Parent",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 77.2,
+      "comp": null,
+      "nli": 0.8666666666666667
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A04",
+      "persona": "Faculty",
+      "status": "DETERMINISTIC_OLLAMA_UNAVAILABLE",
+      "lat": 60.6,
+      "comp": null,
+      "nli": 0.7916666666666666
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A05",
+      "persona": "Visitor",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 69.6,
+      "comp": null,
+      "nli": 0.8181818181818182
+    },
+    {
+      "model": "qwen3:4b",
+      "id": "A06",
+      "persona": "Administrator",
+      "status": "FALLBACK_AFTER_UNSUPPORTED_CLAIMS",
+      "lat": 74.9,
+      "comp": null,
+      "nli": 1.0
+    }
+  ]
+}
